@@ -1,0 +1,14 @@
+anthropic
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+streamlit
+python-dotenv
+PyPDF2
+python-docx
+rank-bm25
+langchain
+langchain-anthropic
+langchain-community
+tiktoken
